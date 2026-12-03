@@ -48,3 +48,26 @@ console.log(averageNumbers(1, 2, 3, 4, 5)); // Output: 3
 
 
 
+
+// lets add first name and last name using rest operator
+
+function fullName(...name) {
+console.log(name.join(' ')); // Output: John Doe
+
+
+}
+
+
+
+
+let firstName = 'John';
+let lastName = 'Doe';
+
+console.log([firstName, lastName].join(' '));
+    // Output: John Doe
+
+
+fullName('John', 'Doe');
+
+
+
