@@ -32,3 +32,4 @@ console.log(isEven(4)); // Output: "It's even!"
 console.log(isEven(7)); // Output: "It's odd!"
 
 
+
